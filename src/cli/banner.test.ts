@@ -34,7 +34,9 @@ describe("formatCliBannerLine", () => {
       richTty: false,
     });
 
-    expect(line).toBe("🦞 OpenClaw 2026.3.7 (abc1234) — All your chats, one OpenClaw.");
+    expect(line).toBe(
+      "🦞 OpenClaw 2026.3.7 (abc1234) — All your chats, one OpenClaw. T-Claw lab build.",
+    );
   });
 
   it("prefers explicit tagline mode over config", () => {
@@ -46,6 +48,8 @@ describe("formatCliBannerLine", () => {
       mode: "default",
     });
 
-    expect(line).toBe("🦞 OpenClaw 2026.3.7 (abc1234) — All your chats, one OpenClaw.");
+    expect(line).toBe(
+      "🦞 OpenClaw 2026.3.7 (abc1234) — All your chats, one OpenClaw. T-Claw lab build.",
+    );
   });
 });
